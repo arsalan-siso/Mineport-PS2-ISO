@@ -1,0 +1,12 @@
+# ملفات مؤقتة
+*.tmp
+*.log
+.DS_Store
+
+# ملفات النسخ الاحتياطي
+*.BACKUP
+*.old
+
+# مجلدات نظامية
+Thumbs.db
+desktop.ini
